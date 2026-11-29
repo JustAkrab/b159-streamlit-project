@@ -26,3 +26,20 @@
 2026-11-15 16:05:39,152 [INFO] e3_resource_vs_tool.py: <module>: Starting MCP server
 2026-11-15 16:32:29,680 [DEBUG] e3_resource_vs_tool.py: ticket_schema_resource: ticket schema resource {'type': 'object', 'properties': {'short_description': {'type': 'string', 'minLength': 5}, 'description': {'type': 'string', 'minLength': 10}, 'urgency': {'type': 'string', 'enum': ['1', '2', '3'], 'default': '2'}, 'impact': {'type': 'string', 'enum': ['1', '2', '3'], 'default': '2'}}, 'required': ['short_description', 'description']}
 2026-11-15 16:33:59,914 [DEBUG] e3_resource_vs_tool.py: ticket_schema_resource: ticket schema resource {'type': 'object', 'properties': {'short_description': {'type': 'string', 'minLength': 5}, 'description': {'type': 'string', 'minLength': 10}, 'urgency': {'type': 'string', 'enum': ['1', '2', '3'], 'default': '2'}, 'impact': {'type': 'string', 'enum': ['1', '2', '3'], 'default': '2'}}, 'required': ['short_description', 'description']}
+2026-11-26 15:10:43,424 [INFO] e2_tool_with_pydantic_schema.py: <module>: Starting MCP server
+2026-11-26 15:10:58,919 [DEBUG] e2_tool_with_pydantic_schema.py: create_ticket: Ticket created successfully: {'ticket_id': 'TICKET-0001', 'title': 'VPN connection is down', 'priority': 'medium'}
+2026-11-26 15:12:28,531 [DEBUG] e2_tool_with_pydantic_schema.py: create_ticket: Ticket created successfully: {'ticket_id': 'TICKET-0002', 'title': 'VPN connection is down', 'priority': 'medium'}
+2026-11-26 15:12:30,633 [DEBUG] e2_tool_with_pydantic_schema.py: create_ticket: Ticket created successfully: {'ticket_id': 'TICKET-0003', 'title': 'VPN connection is down', 'priority': 'medium'}
+2026-11-26 15:12:32,080 [DEBUG] e2_tool_with_pydantic_schema.py: create_ticket: Ticket created successfully: {'ticket_id': 'TICKET-0004', 'title': 'VPN connection is down', 'priority': 'medium'}
+2026-11-26 15:13:09,256 [DEBUG] e2_tool_with_pydantic_schema.py: create_ticket: Ticket created successfully: {'ticket_id': 'TICKET-0005', 'title': 'VPN connection is down', 'priority': 'medium'}
+2026-11-26 15:13:10,432 [DEBUG] e2_tool_with_pydantic_schema.py: create_ticket: Ticket created successfully: {'ticket_id': 'TICKET-0006', 'title': 'VPN connection is down', 'priority': 'medium'}
+2026-11-27 23:57:18,049 [INFO] e2_tool_with_pydantic_schema.py: <module>: Starting MCP server
+2026-11-27 23:57:25,448 [INFO] e2_tool_with_pydantic_schema.py: <module>: Starting MCP server
+2026-11-28 00:00:03,658 [INFO] e2_tool_with_pydantic_schema.py: <module>: Starting MCP server
+2026-11-28 00:00:07,044 [INFO] e2_tool_with_pydantic_schema.py: <module>: Starting MCP server
+2026-11-28 00:01:28,643 [INFO] e3_resource_vs_tool.py: <module>: Starting MCP server
+2026-11-28 00:01:56,430 [INFO] e3_resource_vs_tool.py: <module>: Starting MCP server
+2026-11-28 00:01:56,459 [INFO] e2_tool_with_pydantic_schema.py: <module>: Starting MCP server
+2026-11-28 00:01:58,543 [INFO] e3_resource_vs_tool.py: <module>: Starting MCP server
+2026-11-28 00:01:58,544 [INFO] e2_tool_with_pydantic_schema.py: <module>: Starting MCP server
+2026-11-29 14:51:06,866 [DEBUG] e3_resource_vs_tool.py: get_ticket_schema_tool: ticket schema{'type': 'object', 'properties': {'short_description': {'type': 'string', 'minLength': 5}, 'description': {'type': 'string', 'minLength': 10}, 'urgency': {'type': 'string', 'enum': ['1', '2', '3'], 'default': '2'}, 'impact': {'type': 'string', 'enum': ['1', '2', '3'], 'default': '2'}}, 'required': ['short_description', 'description']}
